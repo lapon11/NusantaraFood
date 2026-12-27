@@ -46,9 +46,9 @@ Struktur direktori proyek NusantaraFood adalah sebagai berikut:
 NusantaraFood/
 │
 ├── dataset/
+│   ├── test/
 │   ├── train/
-│   ├── validation/
-│   └── test/
+│   └── validation/
 │
 ├── models/
 │   ├── cnn_model.keras
@@ -57,14 +57,18 @@ NusantaraFood/
 │   └── results.json
 │
 ├── evaluation_results/
+│   ├── confusion_matrix_custom_cnn.png
+│   ├── confusion_matrix_mobilenetv2.png
 │   └── evaluation_results.json
 │
 ├── .gitignore
 ├── app.py
-├── train.py
+├── augmentation.py
+├── check_dataset.py
 ├── evaluation.py
+├── README.md
 ├── requirements.txt
-└── README.md
+└── train.py
 ```
 
 Keterangan:
@@ -243,12 +247,13 @@ Berikut merupakan format tabel perbandingan hasil evaluasi kedua model.
 
 | Metrik Evaluasi | Custom CNN | MobileNetV2 |
 |---|---|---|
-| Accuracy | [Isi hasil] | [Isi hasil] |
-| Precision | [Isi hasil] | [Isi hasil] |
-| Recall | [Isi hasil] | [Isi hasil] |
-| F1-Score | [Isi hasil] | [Isi hasil] |
+| Loss | [1.0330] | [0.3419] |
+| Accuracy | [0.6506] | [0.9036] |
+| Evaluate Accuracy| [0.6506] | [0.9036] |
+| Precision | [0.6601] | [0.9047] |
+| Recall | [0.6506] | [0.9036] |
+| F1-Score | [0.6497] | [0.9037] |
 
-*Catatan: Nilai evaluasi diisi berdasarkan hasil pengujian aktual dari evaluation.py, bukan nilai perkiraan.*
 
 ### 7.2 Grafik Perbandingan Model
 
@@ -339,9 +344,7 @@ Informasi yang disajikan meliputi:
 
 Aplikasi NusantaraFood dikembangkan menggunakan Streamlit dan direncanakan dapat diakses secara online melalui Streamlit Community Cloud.
 
-**Link Demo:**
-
-[Isi tautan deployment Streamlit Community Cloud]
+**Link Demo:** https://nusantarafood-uulmwhfdhnyktepvwvuvdj.streamlit.app/
 
 ## 10. Repository GitHub
 
