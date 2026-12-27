@@ -1,0 +1,15 @@
+{
+    "CNN": {
+        "train_accuracy": 0.6351823806762695,
+        "validation_accuracy": 0.6679999828338623,
+        "validation_loss": 0.964255690574646
+    },
+    "MobileNetV2": {
+        "selected_stage": "Fine Tuning",
+        "train_accuracy": 0.9710144996643066,
+        "validation_accuracy": 0.8920000195503235,
+        "validation_loss": 0.3473604917526245,
+        "stage1_validation_accuracy": 0.8820000290870667,
+        "stage2_validation_accuracy": 0.8920000195503235
+    }
+}
