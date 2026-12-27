@@ -76,22 +76,6 @@ NusantaraFood/
 └── train.py
 ```
 
-Keterangan:
-- `dataset/` : Menyimpan dataset gambar makanan tradisional.
-- `train/` : Dataset untuk proses pelatihan model.
-- `validation/` : Dataset untuk validasi selama pelatihan.
-- `test/` : Dataset untuk pengujian model.
-- `models/` : Menyimpan model hasil pelatihan dan file pendukung.
-- `cnn_model.keras` : Model Custom CNN.
-- `mobilenetv2_model.keras` : Model MobileNetV2.
-- `class_names.json` : Menyimpan daftar nama kelas makanan.
-- `results.json` : Menyimpan hasil pelatihan model.
-- `evaluation_results/` : Menyimpan hasil evaluasi model.
-- `app.py` : Program aplikasi web menggunakan Streamlit.
-- `train.py` : Program pelatihan model Deep Learning.
-- `evaluation.py` : Program evaluasi dan perbandingan model.
-- `requirements.txt` : Daftar library yang dibutuhkan.
-
 ## 4. Dataset
 
 Dataset yang digunakan dalam proyek ini merupakan kumpulan citra makanan tradisional Indonesia yang dikelompokkan berdasarkan kategori atau jenis makanan.
