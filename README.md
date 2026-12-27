@@ -51,9 +51,14 @@ NusantaraFood/
 │   └── validation/
 │
 ├── models/
-│   ├── cnn_model.keras
-│   ├── mobilenetv2_model.keras
 │   ├── class_names.json
+│   ├── cnn_accuracy.png
+│   ├── cnn_best.keras
+│   ├── cnn_model.keras
+│   ├── mobilenet_stage1_best.keras
+│   ├── mobilenet_stage1_best.keras
+│   ├── mobilenetv2_accuracy.png
+│   ├── mobilenetv2_model.keras
 │   └── results.json
 │
 ├── evaluation_results/
