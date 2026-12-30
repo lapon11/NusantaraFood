@@ -590,10 +590,10 @@ elif page == "Prediksi Makanan":
                     dtype=np.float32
                 )
 
-                # Custom CNN dilatih menggunakan input 0-1.
-                # MobileNetV2 memiliki Rescaling internal.
-                if model_choice == "Custom CNN":
-                    image_array = image_array / 255.0
+               # Kedua model dilatih menggunakan input gambar 0-1.
+                # MobileNetV2 melakukan normalisasi lanjutan
+                # melalui layer Rescaling internal.
+                image_array = image_array / 255.0
 
                 image_array = np.expand_dims(
                     image_array,
