@@ -35,5 +35,4 @@ dataset/
 # Temporary evaluation cache
 .pytest_cache/
 
-# Model Deep Learning berukuran besar
-models/*.keras
+
